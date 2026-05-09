@@ -1,0 +1,74 @@
+#contact-section {
+  background-color: #dff8ff;
+  padding: 3rem 1rem;
+  text-align: center;
+}
+
+/* CARD */
+.contact-card {
+  max-width: 600px;
+  margin: auto;
+  background: white;
+  padding: 40px;
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* TITLE (Same as About Section) */
+.contact-card h2 {
+  font-size: 2rem;
+  color: black !important;
+  font-weight: 700;
+  text-shadow: none;
+  margin-bottom: 25px;
+  position: relative;
+  display: inline-block;
+}
+
+.contact-card h2::after {
+  content: "";
+  width: 80px;
+  height: 4px;
+  background: rgb(113, 69, 170);
+  display: block;
+  margin: 6px auto 0;
+  border-radius: 2px;
+}
+
+/* FORM */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid #d8e8ff;
+  background: #f5faff;
+  font-size: 1rem;
+}
+
+.contact-form textarea {
+  height: 130px;
+  resize: none;
+}
+
+/* BUTTON */
+.contact-form button {
+  background: linear-gradient(90deg, #0b6b8f, #14a2c6);
+  color: white;
+  padding: 12px 25px;
+  border-radius: 10px;
+  font-size: 1rem;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.contact-form button:hover {
+  opacity: 0.85;
+}

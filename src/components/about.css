@@ -1,0 +1,103 @@
+.about-section {
+  background-color: #dff8ff !important;
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+  text-align: center;
+}
+
+/* ================================
+   ABOUT TITLE — BLACK + SKY BLUE LINE
+   ================================ */
+.about-section .section-title {
+  font-size: 2.7rem;
+  color: black !important;      /* 🔥 BLACK TITLE */
+  font-weight: 700;
+  margin-bottom: 30px;
+  text-shadow: none !important;
+  position: relative;
+  display: inline-block;
+}
+
+.about-section .section-title::after {
+  content: "";
+  width: 80px;
+  height: 4px;
+  background: #4edbff !important;   /* 🔥 SKY BLUE UNDERLINE */
+  display: block;
+  margin: 6px auto 0;
+  border-radius: 2px;
+}
+
+/* Layout */
+.about-container {
+  padding-left: 2rem;
+  padding-right: 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* Left */
+.about-left {
+  flex: 1;
+  min-width: 280px;
+  text-align: left;
+}
+
+/* LIST TEXT BLACK */
+.about-list {
+  list-style: disc;
+  padding-left: 20px;
+  margin-bottom: 20px;
+}
+
+.about-list li {
+  margin-bottom: 12px;
+  color: black !important;
+  font-size: 1.05rem;
+}
+
+/* Button */
+.cv-btn {
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  background: linear-gradient(90deg, #0b6b8f, #14a2c6);
+  color: black !important;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Right */
+.about-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.about-photo {
+  width: 330px;
+  height: 430px;
+  object-fit: cover;
+  border-radius: 14px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-left {
+    text-align: center;
+  }
+
+  .about-list {
+    list-style: none;
+    padding-left: 0;
+  }
+}

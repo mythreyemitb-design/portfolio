@@ -1,0 +1,29 @@
+.home-section {
+  text-align: center;
+  padding: 3rem 0;   /* ADDED — top and bottom 3rem */
+}
+
+.home-title {
+  font-size: 3rem;
+  color: #bffaff;
+}
+
+.highlight-name {
+  font-weight: 800;
+  color: #fff;
+  text-shadow: 0 0 12px rgba(255,255,255,0.8);
+}
+
+.home-subtitle {
+  margin-top: 12px;
+  color: #d4f7ff;
+}
+
+.home-btn {
+  margin-top: 20px;
+  padding: 12px 26px;
+  border-radius: 10px;
+  background: linear-gradient(90deg,#0b6b8f,#14a2c6);
+  color: white;
+  border: none;
+}

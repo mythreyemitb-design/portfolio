@@ -1,0 +1,41 @@
+#resume {
+  padding: 90px 20px;
+  background: #06202e;
+}
+
+/* TITLE FIX */
+.section-title {
+  color: #ffffff !important;  /* PURE WHITE */
+  text-shadow: none;
+}
+
+.resume-box {
+  max-width: 700px;
+  margin: auto;
+  background: #0b2737;
+  padding: 35px;
+  border-radius: 18px;
+  text-align: center;
+  border: 1.5px solid rgba(41, 211, 255, 0.4);
+  box-shadow: 0 0 22px rgba(41, 211, 255, 0.15);
+}
+
+.resume-box p {
+  color: #c9f6ff;
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+}
+
+.resume-btn {
+  background: #29d3ff;
+  color: #003749;
+  padding: 10px 25px;
+  border-radius: 10px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.resume-btn:hover {
+  background: #53e6ff;
+}
